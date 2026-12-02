@@ -90,7 +90,7 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Half wave rectifier with filter – waveform
 
-![IMAGE]()
+![IMAGE](https://github.com/Vidhya2807/EXP-4/blob/main/Screenshot%202026-12-02%20191433.png)
 
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
