@@ -122,7 +122,7 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 - Form factor: **FF = Vrms / Vdc = 1.57**
 - Peak factor: **PF = Vm / Vrms = 2**
 - Peak inverse voltage: **PIV = Vm**
-![image]()
+![image](https://github.com/Vidhya2807/EXP-4/blob/main/half%20.jpeg)
 ### B. Full wave bridge rectifier
 
 - Average (DC) voltage: **Vdc = 2Vm / π**
