@@ -134,7 +134,7 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 - Form factor: **FF = Vrms / Vdc = 1.11**
 - Peak factor: **PF = Vm / Vrms = √2 = 1.414**
 - Peak inverse voltage: **PIV = Vm**
-![image]()
+![image](https://github.com/Vidhya2807/EXP-4/blob/main/full.jpeg)
 ### C. With capacitor filter
 
 - Half wave: **γ = 1 / (2√3 f C RL)**
